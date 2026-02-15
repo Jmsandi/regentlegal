@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal — Regent Community App</title>
+    <style>
+        :root {
+            --primary: #7C3AED;
+            --primary-dark: #6D28D9;
+            --primary-light: #EDE9FE;
+            --text: #1E293B;
+            --text-muted: #64748B;
+            --bg: #FAFBFF;
+            --card: #FFFFFF;
+            --border: #E2E8F0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, Helvetica, Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #7C3AED 0%, #6D28D9 50%, #5B21B6 100%);
+            padding: 72px 24px 56px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(ellipse at 30% 50%, rgba(255, 255, 255, 0.08) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .header .logo {
+            width: 64px;
+            height: 64px;
+            border-radius: 18px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 28px;
+            font-weight: 800;
+            color: #FFFFFF;
+            position: relative;
+        }
+
+        .header h1 {
+            font-size: 34px;
+            font-weight: 800;
+            color: #FFFFFF;
+            letter-spacing: -0.5px;
+            position: relative;
+        }
+
+        .header .subtitle {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 15px;
+            margin-top: 8px;
+            font-weight: 500;
+            position: relative;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 48px 24px 80px;
+            flex: 1;
+        }
+
+        .cards {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 28px 28px;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            transition: all 0.25s ease;
+        }
+
+        .card:hover {
+            box-shadow: 0 8px 32px rgba(124, 58, 237, 0.1);
+            border-color: var(--primary-light);
+            transform: translateY(-2px);
+        }
+
+        .card .icon-box {
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            background: var(--primary-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            flex-shrink: 0;
+            transition: background 0.25s ease;
+        }
+
+        .card:hover .icon-box {
+            background: linear-gradient(135deg, #7C3AED, #6D28D9);
+        }
+
+        .card:hover .icon-box span {
+            filter: grayscale(1) brightness(10);
+        }
+
+        .card-content {
+            flex: 1;
+        }
+
+        .card-content h2 {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 4px;
+        }
+
+        .card-content p {
+            font-size: 14px;
+            color: var(--text-muted);
+            line-height: 1.5;
+        }
+
+        .card .arrow {
+            color: #CBD5E1;
+            font-size: 20px;
+            transition: color 0.25s ease, transform 0.25s ease;
+            flex-shrink: 0;
+        }
+
+        .card:hover .arrow {
+            color: var(--primary);
+            transform: translateX(4px);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 32px 24px;
+            color: var(--text-muted);
+            font-size: 13px;
+            border-top: 1px solid var(--border);
+        }
+
+        @media (max-width: 600px) {
+            .header {
+                padding: 56px 20px 44px;
+            }
+
+            .header h1 {
+                font-size: 28px;
+            }
+
+            .container {
+                padding: 32px 16px 60px;
+            }
+
+            .card {
+                padding: 22px 20px;
+                gap: 16px;
+                border-radius: 14px;
+            }
+
+            .card .icon-box {
+                width: 44px;
+                height: 44px;
+                border-radius: 12px;
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <div class="logo">R</div>
+        <h1>Regent Community</h1>
+        <p class="subtitle">Legal Information &amp; Policies</p>
+    </div>
+
+    <div class="container">
+        <div class="cards">
+            <a href="./privacy-policy.html" class="card">
+                <div class="icon-box"><span>🔒</span></div>
+                <div class="card-content">
+                    <h2>Privacy Policy</h2>
+                    <p>How we collect, use, and protect your personal information when using our app.</p>
+                </div>
+                <span class="arrow">→</span>
+            </a>
+
+            <a href="./terms-of-service.html" class="card">
+                <div class="icon-box"><span>📜</span></div>
+                <div class="card-content">
+                    <h2>Terms of Service</h2>
+                    <p>Rules and guidelines for using the Regent Community App and its services.</p>
+                </div>
+                <span class="arrow">→</span>
+            </a>
+
+            <a href="./data-deletion.html" class="card">
+                <div class="icon-box"><span>🗑️</span></div>
+                <div class="card-content">
+                    <h2>Data Deletion Instructions</h2>
+                    <p>How to request the deletion of your personal data from our systems.</p>
+                </div>
+                <span class="arrow">→</span>
+            </a>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 Regent Community App. All rights reserved.</p>
+    </div>
+</body>
+
+</html>

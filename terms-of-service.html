@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service — Regent Community App</title>
+    <style>
+        :root {
+            --primary: #7C3AED;
+            --primary-light: #EDE9FE;
+            --text: #1E293B;
+            --text-muted: #64748B;
+            --bg: #FAFBFF;
+            --card: #FFFFFF;
+            --border: #E2E8F0;
+            --accent: #F1F5F9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, Helvetica, Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #7C3AED 0%, #6D28D9 50%, #5B21B6 100%);
+            padding: 60px 24px 48px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(ellipse at 30% 50%, rgba(255, 255, 255, 0.08) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .header h1 {
+            font-size: 32px;
+            font-weight: 800;
+            color: #FFFFFF;
+            letter-spacing: -0.5px;
+            position: relative;
+        }
+
+        .header .subtitle {
+            color: rgba(255, 255, 255, 0.75);
+            font-size: 14px;
+            margin-top: 8px;
+            font-weight: 500;
+            position: relative;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            color: #FFFFFF;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 6px 16px;
+            border-radius: 100px;
+            margin-top: 16px;
+            position: relative;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 40px 24px 80px;
+        }
+
+        .section {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 32px;
+            margin-bottom: 20px;
+            transition: box-shadow 0.2s ease;
+        }
+
+        .section:hover {
+            box-shadow: 0 4px 24px rgba(124, 58, 237, 0.06);
+        }
+
+        .section h2 {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section h2 .icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            background: var(--primary-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+
+        .section p {
+            color: var(--text-muted);
+            font-size: 15px;
+            margin-bottom: 12px;
+        }
+
+        .section p:last-child {
+            margin-bottom: 0;
+        }
+
+        .contact-card {
+            background: var(--accent);
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin-top: 8px;
+        }
+
+        .contact-card a {
+            color: var(--primary);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .contact-card a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 32px 24px;
+            color: var(--text-muted);
+            font-size: 13px;
+            border-top: 1px solid var(--border);
+            margin-top: 20px;
+        }
+
+        .footer a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        @media (max-width: 600px) {
+            .header {
+                padding: 48px 20px 36px;
+            }
+
+            .header h1 {
+                font-size: 26px;
+            }
+
+            .container {
+                padding: 24px 16px 60px;
+            }
+
+            .section {
+                padding: 24px 20px;
+                border-radius: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <h1>Terms of Service</h1>
+        <p class="subtitle">Regent Community App</p>
+        <span class="badge">Last updated: February 14, 2026</span>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <p>By using this application, you agree to the following terms. Please read them carefully before
+                continuing.</p>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">📱</span> Use of Service</h2>
+            <p>This application provides authentication and related services for registered users. Access to the service
+                is granted upon successful account creation and agreement to these terms.</p>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">👤</span> User Responsibilities</h2>
+            <p>Users agree to provide accurate information and not misuse the platform. Any fraudulent, abusive, or
+                illegal use of the service may result in immediate account suspension.</p>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">🚫</span> Account Termination</h2>
+            <p>We reserve the right to suspend or terminate accounts that violate our policies. Users will be notified
+                of any such action when possible.</p>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">⚠️</span> Limitation of Liability</h2>
+            <p>We are not responsible for losses resulting from unauthorized access or service downtime. The service is
+                provided "as is" without warranties of any kind, whether express or implied.</p>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">🔄</span> Changes</h2>
+            <p>We may update these terms at any time. Continued use of the application after changes have been made
+                constitutes acceptance of the updated terms.</p>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">📧</span> Contact</h2>
+            <p>For questions about these terms, reach out to us:</p>
+            <div class="contact-card">
+                <p>Email: <a href="mailto:support@regentcommunity.com">support@regentcommunity.com</a></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 Regent Community App. All rights reserved.</p>
+        <p style="margin-top: 8px;">
+            <a href="./privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp;
+            <a href="./data-deletion.html">Data Deletion</a>
+        </p>
+    </div>
+</body>
+
+</html>
